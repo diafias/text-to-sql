@@ -1,0 +1,27 @@
+# Core dependencies
+python-dotenv==1.0.0
+
+# PDF processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+pillow==10.1.0
+lxml==4.9.3
+
+# LangChain ecosystem
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-openai==0.0.5
+langchain-groq==0.0.1
+langchain-anthropic==0.1.0
+langchain-google-genai==1.0.0
+
+# Vector stores and embeddings
+chromadb==0.4.22
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+
+# Utilities
+pandas==2.1.4
+
+# Anthropic
+anthropic==0.18.0

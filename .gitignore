@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables & API Keys (PENTING!)
+.env
+*.env
+.env.local
+
+# VSCode
+.vscode/
+*.code-workspace
+
+
+tables/
+*.csv
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Jupyter Notebook (kalau ada)
+.ipynb_checkpoints/
+
+# Model cache
+.cache/
+models/
